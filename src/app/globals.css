@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #08080a;
+    color: #f7efe0;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #08080a;
+    background-image:
+      radial-gradient(circle at 50% 0%, rgba(244, 196, 78, 0.11), transparent 48%),
+      radial-gradient(circle at 15% 40%, rgba(194, 136, 26, 0.08), transparent 45%),
+      radial-gradient(circle at 85% 75%, rgba(244, 196, 78, 0.08), transparent 48%);
+  }
+
+  ::selection {
+    background-color: rgba(244, 196, 78, 0.35);
+    color: #fffdf7;
+  }
+}
+
+@layer utilities {
+  .text-gold-foil {
+    background: linear-gradient(
+      125deg,
+      #fff8d6 0%,
+      #f8d36a 26%,
+      #d69b24 50%,
+      #fce594 74%,
+      #9a660e 100%
+    );
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .glass-atelier {
+    background: linear-gradient(
+      150deg,
+      rgba(22, 19, 14, 0.82) 0%,
+      rgba(10, 10, 12, 0.92) 100%
+    );
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(244, 196, 78, 0.28);
+  }
+
+  .perspective-1200 {
+    perspective: 1200px;
+  }
+
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+
+  .backface-hidden {
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+  }
+
+  .rotate-y-180 {
+    transform: rotateY(180deg);
+  }
+
+  .atelier-texture {
+    background-image:
+      radial-gradient(rgba(255, 246, 200, 0.09) 1px, transparent 0),
+      radial-gradient(rgba(244, 196, 78, 0.06) 1px, transparent 0);
+    background-size: 26px 26px;
+    background-position: 0 0, 13px 13px;
+  }
+}
+
+/* Royal Gold Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #08080a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #8a560b, #f4c44e, #6b4408);
+  border-radius: 9999px;
+}
